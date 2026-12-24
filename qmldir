@@ -1,0 +1,45 @@
+module Daix
+
+# Ядро и синглтоны (автоподсветка DaixTheme.*, DaixToken.*, DaixType.*, DaixMotion.*!)
+singleton DaixTheme 1.0 core/DaixTheme.qml
+singleton DaixToken 1.0 core/DaixToken.qml
+singleton DaixType 1.0 core/DaixType.qml
+singleton DaixMotion 1.0 core/DaixMotion.qml
+
+# Геометрия
+DaixRectangle 1.0 necc/DaixRectangle.qml
+
+# Все 28 контролов M3E
+DaixButton 1.0 controls/DaixButton.qml
+DaixCard 1.0 controls/DaixCard.qml
+DaixCarousel 1.0 controls/DaixCarousel.qml
+DaixCheckbox 1.0 controls/DaixCheckbox.qml
+DaixChip 1.0 controls/DaixChip.qml
+DaixDatePicker 1.0 controls/DaixDatePicker.qml
+DaixDialog 1.0 controls/DaixDialog.qml
+DaixDivider 1.0 controls/DaixDivider.qml
+DaixFloatingActionButton 1.0 controls/DaixFloatingActionButton.qml
+DaixIcon 1.0 controls/DaixIcon.qml
+DaixIconButton 1.0 controls/DaixIconButton.qml
+DaixList 1.0 controls/DaixList.qml
+DaixLoadingIndicator 1.0 controls/DaixLoadingIndicator.qml
+DaixMenu 1.0 controls/DaixMenu.qml
+DaixNavigationBar 1.0 controls/DaixNavigationBar.qml
+DaixNavigationDrawer 1.0 controls/DaixNavigationDrawer.qml
+DaixNavigationRail 1.0 controls/DaixNavigationRail.qml
+DaixProgressIndicator 1.0 controls/DaixProgressIndicator.qml
+DaixRadioButton 1.0 controls/DaixRadioButton.qml
+DaixScrollField 1.0 controls/DaixScrollField.qml
+DaixSearchBar 1.0 controls/DaixSearchBar.qml
+DaixSegmentedButton 1.0 controls/DaixSegmentedButton.qml
+DaixSideSheet 1.0 controls/DaixSideSheet.qml
+DaixSlider 1.0 controls/DaixSlider.qml
+DaixSnackbar 1.0 controls/DaixSnackbar.qml
+DaixSplitButton 1.0 controls/DaixSplitButton.qml
+DaixSwitch 1.0 controls/DaixSwitch.qml
+DaixTabs 1.0 controls/DaixTabs.qml
+DaixTextField 1.0 controls/DaixTextField.qml
+DaixTimePicker 1.0 controls/DaixTimePicker.qml
+DaixToolbar 1.0 controls/DaixToolbar.qml
+DaixTooltip 1.0 controls/DaixTooltip.qml
+DaixTopAppBar 1.0 controls/DaixTopAppBar.qml

@@ -1,0 +1,26 @@
+module Daix.Controls
+DaixIcon 1.0 DaixIcon.qml
+DaixButton 1.0 DaixButton.qml
+DaixButtonGroup 1.0 DaixButtonGroup.qml
+DaixSegmentedButton 1.0 DaixSegmentedButton.qml
+DaixIconButton 1.0 DaixIconButton.qml
+DaixFab 1.0 DaixFab.qml
+DaixChip 1.0 DaixChip.qml
+DaixCard 1.0 DaixCard.qml
+DaixTextField 1.0 DaixTextField.qml
+DaixListItem 1.0 DaixListItem.qml
+DaixSwitch 1.0 DaixSwitch.qml
+DaixCheckbox 1.0 DaixCheckbox.qml
+DaixRadioButton 1.0 DaixRadioButton.qml
+DaixSlider 1.0 DaixSlider.qml
+DaixProgressIndicator 1.0 DaixProgressIndicator.qml
+DaixLoadingIndicator 1.0 DaixLoadingIndicator.qml
+DaixNavigationBar 1.0 DaixNavigationBar.qml
+DaixNavigationRail 1.0 DaixNavigationRail.qml
+DaixNavigationDrawer 1.0 DaixNavigationDrawer.qml
+DaixTabs 1.0 DaixTabs.qml
+DaixToolbar 1.0 DaixToolbar.qml
+DaixBottomSheet 1.0 DaixBottomSheet.qml
+DaixDialog 1.0 DaixDialog.qml
+DaixSnackbar 1.0 DaixSnackbar.qml
+DaixTopAppBar 1.0 DaixTopAppBar.qml

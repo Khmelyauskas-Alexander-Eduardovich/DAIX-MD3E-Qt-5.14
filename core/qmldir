@@ -1,0 +1,6 @@
+module Daix.Core
+singleton DaixToken 1.0 DaixToken.qml
+singleton DaixTheme 1.0 DaixTheme.qml
+singleton DaixMotion 1.0 DaixMotion.qml
+singleton DaixType 1.0 DaixType.qml
+DaixMaterialShapes 1.0 DaixMaterialShapes.js
