@@ -1,4 +1,4 @@
-_An ironical answer to `hypengw/QmlMaterial`_
+_An ironical answer to `hypengw/QmlMaterial` (no offense)_
 
 # Daix MD3E
 
